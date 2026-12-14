@@ -1,43 +1,33 @@
-# 🏥 Centro Médico Petter - Interface Profissional
+# Centro Médico Petter
 
-[![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub%20Pages-blue?style=flat-square&logo=github)](https://wallaceleaal.github.io/Hospital/)
+**HTML5 · CSS3 · Desenvolvimento Web I**
 
-Este projeto é uma interface de gerenciamento para uma clínica oftalmológica, desenvolvida com foco em **UI/UX (User Interface & User Experience)** de alto nível. O objetivo foi aplicar conceitos modernos de design para transmitir a seriedade e a confiança necessárias em ambientes de saúde.
+[Ver demonstração no GitHub Pages](https://wallaceleaal.github.io/Hospital/) · [HTML](index.html) · [CSS](style.css)
 
-## 🌐 Demonstração
-Você pode visualizar o projeto em funcionamento aqui:  
-👉 **[Acesse o Site ao Vivo](https://wallaceleaal.github.io/Hospital/)**
+Protótipo de uma tela de atendimento para uma clínica oftalmológica. O exercício reúne três formas de apresentar informações na mesma página.
 
----
+| Seção | Objetivo de interface |
+| --- | --- |
+| Cadastro de médico | Organizar campos de entrada e rótulos |
+| Médicos do hospital | Facilitar a comparação entre profissionais e valores de consulta |
+| Informações do paciente | Agrupar foto, dados e sintomas para leitura rápida |
 
-## 🛠️ Tecnologias e Conceitos Aplicados
+A interface é estática e não persiste cadastros. Use apenas dados fictícios na demonstração.
 
-O projeto foi construído utilizando as melhores práticas de desenvolvimento Web I:
+## Abrir no Windows
 
-* **HTML5 Semântico:** Para melhor acessibilidade e indexação (SEO).
-* **CSS3 Avançado:** * **Glassmorphism:** Uso de `backdrop-filter: blur` para criar o efeito de vidro fosco nas seções.
-    * **Paleta Médica:** Escolha estratégica de cores (MidnightBlue e SteelBlue) para psicologia das cores no setor de saúde.
-    * **Responsividade:** Layout adaptável para diferentes tamanhos de tela.
-* **Git & GitHub:** Versionamento completo e deploy automatizado via GitHub Pages.
+Com Git instalado, execute no PowerShell.
 
----
-
-## 🚀 Funcionalidades Principais
-
-- [x] **Cadastro de Especialistas:** Interface para registro de médicos e valores de consulta.
-- [x] **Gestão de Dados:** Tabela estruturada para visualização rápida de corpo clínico.
-- [x] **Triagem Visual:** Listagem intuitiva de sintomas para agilizar o atendimento.
-- [x] **UX Design:** Botões com feedback visual (hover) e tipografia legível.
-
----
-
-## 📂 Como rodar o projeto localmente
-
-```bash
-# 1. Clone o repositório
-git clone [https://github.com/WallaceLeaal/Hospital.git](https://github.com/WallaceLeaal/Hospital.git)
-
-# 2. Acesse a pasta
+```powershell
+git clone https://github.com/WallaceLeaal/Hospital.git
 cd Hospital
+Start-Process .\index.html
+```
 
-# 3. Abra o arquivo index.html no seu navegador
+Em outros sistemas, abra `index.html` no navegador. Mantenha `style.css` e a pasta `Imagens` na estrutura original.
+
+## Avaliar a interface
+
+1. Percorra os campos do formulário com a tecla Tab e confira a indicação de foco.
+2. Reduza a largura da janela e observe a leitura das colunas da tabela.
+3. Compare a legibilidade dos títulos e textos sobre os painéis translúcidos.
