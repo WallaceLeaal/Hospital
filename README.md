@@ -14,6 +14,12 @@ Protótipo de uma tela de atendimento para uma clínica oftalmológica. O exerc�
 
 A interface é estática e não persiste cadastros. Use apenas dados fictícios na demonstração.
 
+## Capturas da aplicação
+
+[Computador · 1100 px](docs/tela-1100.svg) · [Celular · 390 px](docs/tela-390.svg)
+
+<img src="docs/tela-1100.svg" width="68%" alt="Tela no computador"> <img src="docs/tela-390.svg" width="25%" alt="Tela no celular">
+
 ## Abrir no Windows
 
 Com Git instalado, execute no PowerShell.
